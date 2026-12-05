@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquário Way | Loja de Aquarismo em Campinas - Taquaral</title>
+  <meta name="description" content="Aquário Way: 35 anos de aquarismo em Campinas. Loja física no Taquaral com peixes de água doce e salgada, corais, plantas e equipamentos.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Aviso de demonstração -->
+  <div class="demo-banner" role="note">Versão de demonstração: proposta de site, não é o site oficial da Aquário Way. Preços e estoque são ilustrativos.</div>
+
+  <!-- Barra superior -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>📍 Rua João Stanis, 107 · Taquaral · Campinas - SP</span>
+      <span class="topbar__right">
+        <a href="tel:+551932521453">(19) 3252-1453</a>
+        <a class="js-whats" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/aquarioway/" target="_blank" rel="noopener">@aquarioway</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="logo" aria-label="Aquário Way - início">
+        <svg viewBox="0 0 48 48" class="logo__icon" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" rx="14" fill="#0b2a4a"/>
+          <path d="M6 30c6-3 10 3 16 0s10-3 14 0 6 2 6 2v8H6z" fill="#1fb5a8"/>
+          <path d="M11 22c3-6 10-8 16-5l6-4-1.5 7.5L33 28l-6-4c-6 3-13 1-16-2z" fill="#ff6b4a"/>
+          <circle cx="16" cy="21" r="1.6" fill="#0b2a4a"/>
+          <circle cx="36" cy="10" r="2" fill="#9fe7e0"/><circle cx="40" cy="6" r="1.2" fill="#9fe7e0"/>
+        </svg>
+        <span class="logo__text"><strong>Aquário Way</strong><small>Aquarismo · Campinas</small></span>
+      </a>
+
+      <form class="search" role="search" onsubmit="return false">
+        <input type="search" id="busca" placeholder="Buscar peixes, corais, plantas, filtros..." aria-label="Buscar">
+        <button type="button" aria-label="Buscar">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </button>
+      </form>
+
+      <button class="cart-btn" id="abrirCarrinho" aria-label="Abrir lista de pedido">
+        <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>
+        <span class="cart-btn__count" id="contadorCarrinho">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="Seções">
+      <div class="container nav__inner">
+        <a href="#peixes">Peixes</a>
+        <a href="#peixes" data-tipo="marinho">Marinhos &amp; Corais</a>
+        <a href="#plantas">Plantas</a>
+        <a href="#produtos" data-cat="equipamentos">Equipamentos</a>
+        <a href="#produtos" data-cat="aquarios">Aquários</a>
+        <a href="#produtos" data-cat="racoes">Rações</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="nav__hl">Visite a loja</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__water" aria-hidden="true">
+        <div class="bubbles" id="bolhas"></div>
+        <div class="hero__fishes" id="cardume"></div>
+        <svg class="hero__plants" viewBox="0 0 1440 220" preserveAspectRatio="none">
+          <path d="M0 220V160c60-20 120 10 180-10s110-50 170-30 90 40 160 30 130-60 210-40 120 50 200 40 140-40 210-30 140 30 160 20v120z" fill="#061a30"/>
+          <path d="M120 220c-10-60 10-110-10-170M140 220c10-50 30-90 20-150M700 220c-5-40 10-70 0-110" stroke="#1fb5a8" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <g fill="#ff6b4a"><path d="M1240 220c-6-30-30-40-34-70 10 10 22 18 26 30 0-24-8-44 0-66 8 22 6 44 4 66 6-14 16-24 30-30-6 26-24 40-26 70z"/></g>
+          <g fill="#c66bff" opacity=".85"><circle cx="1330" cy="186" r="14"/><circle cx="1352" cy="196" r="10"/><circle cx="1312" cy="198" r="9"/></g>
+        </svg>
+      </div>
+      <div class="container hero__content">
+        <p class="eyebrow">Loja física no Taquaral · Campinas - SP</p>
+        <h1><span class="hl">35 anos</span> de aquarismo em Campinas. Água doce e salgada no mesmo lugar.</h1>
+        <p class="hero__lead">Peixes, corais, plantas e equipamentos com quem vive aquarismo há mais de três décadas. Venha ver as baterias de perto ou fale com a gente antes de montar o seu aquário.</p>
+        <div class="hero__ctas">
+          <a href="#peixes" class="btn btn--primary">Ver peixes e corais</a>
+          <a href="#" class="btn btn--ghost js-whats" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>35 anos</strong><span>de aquarismo</span></li>
+          <li><strong>Doce + salgada</strong><span>peixes, corais e plantas aquáticas</span></li>
+          <li><strong>16,7 mil</strong><span>seguidores no Instagram</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Destaques -->
+    <section class="perks">
+      <div class="container perks__grid">
+        <div class="perk"><span class="perk__ico">🐠</span><div><strong>Água doce</strong><small>Comunitários, ciclídeos, cascudos e especiais</small></div></div>
+        <div class="perk"><span class="perk__ico">🪸</span><div><strong>Água salgada</strong><small>Peixes marinhos, corais e invertebrados</small></div></div>
+        <div class="perk"><span class="perk__ico">🌿</span><div><strong>Plantas</strong><small>Aquáticas de baixa a alta exigência</small></div></div>
+        <div class="perk"><span class="perk__ico">🔧</span><div><strong>Equipamentos</strong><small>Filtragem, iluminação, aquecimento e mais</small></div></div>
+      </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Navegue pela loja</p>
+          <h2>Do primeiro aquário ao reef completo</h2>
+        </div>
+        <div class="cats" id="gradeCategorias"></div>
+      </div>
+    </section>
+
+    <!-- Peixes -->
+    <section class="section section--deep" id="peixes">
+      <div class="container">
+        <div class="section__head section__head--light">
+          <p class="eyebrow">Vitrine viva</p>
+          <h2>Peixes, corais e invertebrados</h2>
+          <p>O estoque muda toda semana e chega peixe novo com frequência. Monte sua lista e confirme a disponibilidade pelo WhatsApp antes de vir.</p>
+        </div>
+
+        <div class="filters" id="filtrosPeixes" role="tablist" aria-label="Filtrar peixes"></div>
+        <div class="fish-grid" id="gradePeixes"></div>
+        <p class="empty" id="semPeixes" hidden>Nada encontrado para essa busca. Pergunte pelo WhatsApp: pode ter chegado hoje.</p>
+      </div>
+    </section>
+
+    <!-- Plantas -->
+    <section class="section section--plants" id="plantas">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Plantas</p>
+          <h2>Plantas para aquário</h2>
+          <p>Das resistentes, que vão bem sem CO₂ e com pouca luz, às de tapete para aquapaisagismo. Filtre por exigência, posição no aquário e necessidade de CO₂.</p>
+        </div>
+        <div class="pfilters" id="filtrosPlantas" aria-label="Filtrar plantas"></div>
+        <div class="plant-grid" id="gradePlantas"></div>
+        <p class="empty" id="semPlantas" hidden>Nenhuma planta encontrada para essa busca.</p>
+      </div>
+    </section>
+
+    <!-- Produtos -->
+    <section class="section section--soft" id="produtos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Equipamentos e insumos</p>
+          <h2>Tudo para montar e manter</h2>
+        </div>
+        <div class="filters filters--light" id="filtrosProdutos" role="tablist" aria-label="Filtrar produtos"></div>
+        <div class="product-grid" id="gradeProdutos"></div>
+        <p class="empty" id="semProdutos" hidden>Nenhum produto encontrado para essa busca.</p>
+      </div>
+    </section>
+
+    <!-- Doce x Salgada -->
+    <section class="section section--sand">
+      <div class="container split">
+        <article class="split__card split__card--doce">
+          <span class="badge">Água doce</span>
+          <h3>Seu primeiro aquário ou um plantado de respeito</h3>
+          <ul>
+            <li>Escolha de tamanho e equipamentos para o seu espaço</li>
+            <li>Ciclagem orientada antes dos peixes</li>
+            <li>Comunidade compatível para o seu volume de água</li>
+            <li>Plantas, substrato fértil, CO₂ e iluminação certa</li>
+          </ul>
+          <a href="#" class="btn btn--primary js-whats" data-msg="Olá! Quero montar um aquário de água doce. Podem me ajudar?" target="_blank" rel="noopener">Quero montar de água doce</a>
+        </article>
+        <article class="split__card split__card--salgada">
+          <span class="badge badge--coral">Água salgada</span>
+          <h3>Marinho e reef sem mistério</h3>
+          <ul>
+            <li>Sal, rochas, sump e skimmer dimensionados</li>
+            <li>Peixes marinhos adaptados e alimentando</li>
+            <li>Corais moles, LPS e SPS para cada nível</li>
+            <li>Testes e suplementação para manter estável</li>
+          </ul>
+          <a href="#" class="btn btn--coral js-whats" data-msg="Olá! Quero montar um aquário marinho/reef. Podem me ajudar?" target="_blank" rel="noopener">Quero montar um marinho</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vídeos -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Assista</p>
+          <h2>Por dentro da Aquário Way</h2>
+          <p>Tour pela loja, as baterias de peixes e montagens explicadas passo a passo.</p>
+        </div>
+        <div class="videos" id="gradeVideos"></div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section section--deep" id="sobre">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">Sobre a loja</p>
+          <h2>Referência em aquarismo em Campinas</h2>
+          <p>A Aquário Way é uma loja física no bairro Taquaral, em Campinas. São 35 anos de experiência com aquarismo e uma das maiores variedades da região em peixes de água doce e salgada, corais, plantas e equipamentos.</p>
+          <p>Aqui você vê os peixes nas baterias, tira dúvidas com quem entende e sai com tudo o que precisa para o seu aquário dar certo.</p>
+          <div class="hero__ctas">
+            <a href="https://www.instagram.com/aquarioway/" class="btn btn--primary" target="_blank" rel="noopener">Seguir no Instagram</a>
+            <a href="#contato" class="btn btn--ghost">Como chegar</a>
+          </div>
+        </div>
+        <ul class="about__facts">
+          <li><strong>35</strong><span>anos de aquarismo</span></li>
+          <li><strong>2</strong><span>mundos: água doce e salgada</span></li>
+          <li><strong>16,7 mil</strong><span>aquaristas acompanham no Instagram</span></li>
+          <li><strong>Taquaral</strong><span>loja física em Campinas</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato">
+      <div class="container contact">
+        <div>
+          <p class="eyebrow">Visite a loja</p>
+          <h2>Venha ver os aquários de perto</h2>
+          <ul class="contact__list">
+            <li><span>📍</span><div><strong>Endereço</strong>Rua João Stanis, 107, Taquaral, Campinas - SP, 13076-270</div></li>
+            <li><span>🕘</span><div><strong>Horário</strong>Consulte o horário atualizado no Instagram ou pelo WhatsApp</div></li>
+            <li><span>📞</span><div><strong>Telefone</strong><a href="tel:+551932521453">(19) 3252-1453</a></div></li>
+            <li><span>💬</span><div><strong>WhatsApp</strong><a class="js-whats" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></li>
+            <li><span>📸</span><div><strong>Instagram</strong><a href="https://www.instagram.com/aquarioway/" target="_blank" rel="noopener">@aquarioway</a></div></li>
+          </ul>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Jo%C3%A3o+Stanis%2C+107%2C+Taquaral%2C+Campinas+-+SP" class="btn btn--primary" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <div class="map">
+          <iframe title="Mapa da Aquário Way em Campinas" src="https://www.google.com/maps?q=Rua+Jo%C3%A3o+Stanis,+107,+Taquaral,+Campinas+-+SP&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram CTA -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div>
+          <h2>Chegou peixe novo? Sai primeiro no Instagram.</h2>
+          <p>Reels das chegadas da semana, corais, plantas e montagens da loja.</p>
+        </div>
+        <a href="https://www.instagram.com/aquarioway/" class="btn btn--light" target="_blank" rel="noopener">Seguir @aquarioway</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#topo" class="logo logo--light">
+          <span class="logo__text"><strong>Aquário Way</strong><small>Aquarismo · Campinas</small></span>
+        </a>
+        <p>35 anos de aquarismo em Campinas. Loja física com peixes de água doce e salgada, corais, plantas e equipamentos.</p>
+      </div>
+      <div>
+        <h4>Loja</h4>
+        <a href="#peixes">Peixes &amp; Corais</a>
+        <a href="#plantas">Plantas</a>
+        <a href="#produtos">Equipamentos</a>
+        <a href="#videos">Vídeos</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <span>Rua João Stanis, 107</span><span>Taquaral · Campinas - SP</span>
+        <a href="tel:+551932521453">(19) 3252-1453</a>
+        <a class="js-whats" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <a href="https://www.instagram.com/aquarioway/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/watch?v=Eexg0gZjzPU" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="ano"></span> Aquário Way Comércio de Peixes e Animais Ornamentais Ltda</span>
+      <span>CNPJ 02.961.255/0001-46</span>
+    </div>
+  </footer>
+
+  <!-- Lista de pedido -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="carrinho" aria-label="Lista de pedido" aria-hidden="true">
+    <div class="cart__head">
+      <h3>Sua lista</h3>
+      <button class="cart__close" id="fecharCarrinho" aria-label="Fechar lista">×</button>
+    </div>
+    <div class="cart__items" id="itensCarrinho"></div>
+    <div class="cart__foot">
+      <div class="cart__row"><span>Total estimado</span><strong id="subtotal">R$ 0,00</strong></div>
+      <button class="btn btn--primary btn--block" id="finalizar">Enviar lista pelo WhatsApp</button>
+      <small>Peixes e corais vivos: a loja confirma disponibilidade e valores antes de fechar.</small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <a class="whats-float js-whats" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
